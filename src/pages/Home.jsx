@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import Header from "../components/Header";
 import Main from "../components/Main";
@@ -30,19 +30,71 @@ const initState = {
             accountNumber: "654321",
             accountType: "Savings"
         }
-    ]
+    ],
+    numberOfAccounts: 4
 };
 
 function Home() {
 
-    const [state, setState] = useState(initState);
+    const [state, setState] = useState(() => {
 
-    console.log(state);
+        const savedState = localStorage.getItem("bankState");
+
+        return savedState
+            ? JSON.parse(savedState)
+            : initState;
+    });
+
+    useEffect(() => {
+
+        localStorage.setItem(
+            "bankState",
+            JSON.stringify(state)
+        );
+
+    }, [state]);
+
+    function addAccount(newAccount) {
+
+        const account = {
+            id: crypto.randomUUID(),
+            ...newAccount
+        };
+
+        setState((prevState) => ({
+            ...prevState,
+            accounts: [...prevState.accounts, account],
+            numberOfAccounts: prevState.numberOfAccounts + 1
+        }));
+    }
+
+    function deleteAccount(id) {
+
+        setState((prevState) => {
+
+            const updatedAccounts = prevState.accounts.filter(
+                (account) => account.id !== id
+            );
+
+            return {
+                ...prevState,
+                accounts: updatedAccounts,
+                numberOfAccounts: updatedAccounts.length
+            };
+        });
+    }
 
     return (
         <>
             <Header />
-            <Main accounts={state.accounts} />
+
+            <Main
+                accounts={state.accounts}
+                numberOfAccounts={state.numberOfAccounts}
+                onAddAccount={addAccount}
+                onDeleteAccount={deleteAccount}
+            />
+
             <Footer />
         </>
     );

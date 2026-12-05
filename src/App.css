@@ -65,3 +65,81 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/* Account Form */
+
+.account-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.account-form label {
+    font-weight: bold;
+    color: #334155;
+}
+
+.account-form input,
+.account-form select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+.account-form button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.account-form button:hover {
+    background-color: #1d4ed8;
+}
+
+.accounts-count {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Empty Message */
+
+.empty-message {
+    text-align: center;
+    background-color: white;
+    color: #64748b;
+    padding: 25px;
+    border-radius: 10px;
+}

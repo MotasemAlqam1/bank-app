@@ -1,6 +1,8 @@
-function AccountCard({ account }) {
+function AccountCard({ account, onDeleteAccount }) {
+
     return (
         <div className="account-card">
+
             <h3>{account.customerName}</h3>
 
             <p>
@@ -10,6 +12,15 @@ function AccountCard({ account }) {
             <p>
                 Account Type: {account.accountType}
             </p>
+
+            <button
+                type="button"
+                className="delete-btn"
+                onClick={() => onDeleteAccount(account.id)}
+            >
+                Delete Account
+            </button>
+
         </div>
     );
 }
