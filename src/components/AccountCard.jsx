@@ -1,4 +1,9 @@
-function AccountCard({ account, deleteAccount }) {
+import { useContext } from "react";
+import { BankContext } from "../context/BankContext";
+
+function AccountCard({ account }) {
+  const { deleteAccount } = useContext(BankContext);
+
   return (
     <div className="account-card">
       <h3>{account.customerName}</h3>

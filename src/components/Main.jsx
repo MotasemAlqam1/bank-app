@@ -1,6 +1,11 @@
+import { useContext } from "react";
+import { BankContext } from "../context/BankContext";
 import AccountCard from "./AccountCard";
 
-function Main({ accounts, numberOfAccounts, deleteAccount }) {
+function Main() {
+  const { accounts, numberOfAccounts } =
+    useContext(BankContext);
+
   return (
     <main>
       <h2>Bank Accounts</h2>
@@ -15,7 +20,6 @@ function Main({ accounts, numberOfAccounts, deleteAccount }) {
             <AccountCard
               key={account.id}
               account={account}
-              deleteAccount={deleteAccount}
             />
           ))
         )}

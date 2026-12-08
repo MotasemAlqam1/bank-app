@@ -3,24 +3,12 @@ import Main from "../components/Main";
 import Footer from "../components/Footer";
 import AccountForm from "../components/AccountForm";
 
-function Home({
-  accounts,
-  numberOfAccounts,
-  addAccount,
-  deleteAccount,
-}) {
+function Home() {
   return (
     <>
       <Header />
-
-      <AccountForm addAccount={addAccount} />
-
-      <Main
-        accounts={accounts}
-        numberOfAccounts={numberOfAccounts}
-        deleteAccount={deleteAccount}
-      />
-
+      <AccountForm />
+      <Main />
       <Footer />
     </>
   );

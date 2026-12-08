@@ -1,6 +1,9 @@
-import { useState } from "react";
+import { useState, useContext } from "react";
+import { BankContext } from "../context/BankContext";
 
-function AccountForm({ addAccount }) {
+function AccountForm() {
+  const { addAccount } = useContext(BankContext);
+
   const [customerName, setCustomerName] = useState("");
   const [accountNumber, setAccountNumber] = useState("");
   const [accountType, setAccountType] = useState("Savings");
