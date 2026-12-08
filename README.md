@@ -1,16 +1,96 @@
-# React + Vite
+# Bank App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple bank account management application built with React as a learning project at Orange Coding Academy.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display bank accounts in reusable cards.
+- Add and delete bank accounts.
+- Automatically update the total number of accounts.
+- Save account data in Local Storage.
+- Share application state using Context API.
+- Navigate between pages without a full page reload.
+- Display a message when no accounts are available.
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript (ES6+)
+- Vite
+- React Router DOM
+- Context API
+- HTML5 and CSS3
+- Local Storage
 
-## Expanding the ESLint configuration
+## React Concepts Practiced
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Functional Components and JSX
+- Props and State
+- Hooks: `useState`, `useEffect`, `useContext`, and `useNavigate`
+- Event Handling and Controlled Forms
+- Passing Functions as Props and Prop Drilling (before refactoring to Context)
+- List Rendering and Keys
+- Conditional Rendering
+- Immutable State Updates using the Spread Operator and `filter()`
+- Client-side Routing
+
+## Getting Started
+
+Make sure Node.js and npm are installed.
+
+```bash
+git clone https://github.com/MotasemAlqam1/bank-app.git
+cd bank-app
+npm install
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+To create a production build:
+
+```bash
+npm run build
+```
+
+## Pages
+
+| Page | Route | Description |
+| --- | --- | --- |
+| Home | `/` | View and delete accounts and see the total count. |
+| Add Account | `/add-account` | Create a new bank account. |
+| About | `/about` | Learn about the application. |
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   ├── Main.jsx
+│   ├── AccountCard.jsx
+│   └── AccountForm.jsx
+├── context/
+│   └── BankContext.jsx
+├── data/
+│   └── initialState.js
+├── pages/
+│   ├── Home.jsx
+│   ├── AddAccount.jsx
+│   └── About.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## Disclaimer
+
+This is a frontend educational project. It does not connect to a real banking system or database. Use sample data only; do not store sensitive financial or personal information in Local Storage.
+
+## Author
+
+**Motasem Alqam**  
+Full Stack Developer Trainee — Orange Coding Academy
+
+[GitHub](https://github.com/MotasemAlqam1)
