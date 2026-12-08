@@ -19,6 +19,7 @@ const initState = {
       accountType: "Current",
     },
   ],
+  numberOfAccounts: 3,
 };
 
 export default initState;

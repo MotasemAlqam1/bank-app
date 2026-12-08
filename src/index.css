@@ -35,3 +35,37 @@ main {
   border: 1px solid #ddd;
   box-shadow: 0 2px 5px #00000015;
 }
+
+form {
+  background: white;
+  padding: 25px;
+  margin: 25px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+button:hover {
+  opacity: 0.85;
+}
