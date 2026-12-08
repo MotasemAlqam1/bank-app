@@ -69,3 +69,24 @@ button {
 button:hover {
   opacity: 0.85;
 }
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #334155;
+}
+
+nav a.active {
+  background-color: #2563eb;
+}

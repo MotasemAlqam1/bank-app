@@ -1,8 +1,10 @@
 import { useState, useContext } from "react";
+import { useNavigate } from "react-router-dom";
 import { BankContext } from "../context/BankContext";
 
 function AccountForm() {
   const { addAccount } = useContext(BankContext);
+  const navigate = useNavigate();
 
   const [customerName, setCustomerName] = useState("");
   const [accountNumber, setAccountNumber] = useState("");
@@ -23,6 +25,8 @@ function AccountForm() {
     setCustomerName("");
     setAccountNumber("");
     setAccountType("Savings");
+
+    navigate("/");
   }
 
   return (
