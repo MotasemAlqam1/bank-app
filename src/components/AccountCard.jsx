@@ -1,28 +1,11 @@
-function AccountCard({ account, onDeleteAccount }) {
-
-    return (
-        <div className="account-card">
-
-            <h3>{account.customerName}</h3>
-
-            <p>
-                Account Number: {account.accountNumber}
-            </p>
-
-            <p>
-                Account Type: {account.accountType}
-            </p>
-
-            <button
-                type="button"
-                className="delete-btn"
-                onClick={() => onDeleteAccount(account.id)}
-            >
-                Delete Account
-            </button>
-
-        </div>
-    );
+function AccountCard({ account }) {
+  return (
+    <div className="account-card">
+      <h3>{account.customerName}</h3>
+      <p>Account Number: {account.accountNumber}</p>
+      <p>Account Type: {account.accountType}</p>
+    </div>
+  );
 }
 
 export default AccountCard;

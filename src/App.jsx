@@ -1,10 +1,14 @@
+import {useState} from "react";
 import Home from "./pages/Home";
-import "./App.css";
+import initState from "./data/initialState";
 
 function App() {
-    return (
-        <Home />
-    );
+
+  const [state, setState] = useState(initState);
+
+  return (
+    <Home accounts={state.accounts} />
+  )
 }
 
-export default App;
+export default App
